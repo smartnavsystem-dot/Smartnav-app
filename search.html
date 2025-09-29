@@ -1,0 +1,56 @@
+<!-- /campus-app/search.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Nekede SmartNav - Campus Navigation App</title>
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="" />
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="assets/images/CSS/styles.css">
+</head>
+<body>
+
+<!-- Transparent Header -->
+<header class="transparent-header">
+  <img src="assets/Images/logo.png" alt="Logo" class="logo">
+  <h1 class="campus-name">Nekede SmartNav</h1>
+</header>
+
+
+<div class="search-wrapper">
+  <input type="text" id="search-input" placeholder="Search campus location..." autocomplete="off">
+  <ul id="suggestions-list"></ul>
+  <h3>Recent Searches</h3>
+  <ul id="history-list"></ul>
+</div>
+
+    <!-- Bottom Navigation -->
+  <nav class="bottom-nav">
+    <a href="/index.html" class="tab-button ">
+      <i class="fas fa-map-marked-alt"></i>
+      <span>Map</span>
+    </a>
+    <a href="/search.html" class="tab-button active">
+      <i class="fas fa-search"></i>
+      <span>Search</span>
+    </a>
+    <a href="/notice.html" class="tab-button">
+      <i class="fas fa-bell"></i>
+      <span>Notices</span>
+    </a>
+
+    <a href="https://erp.fpno.edu.ng/index.php?login"
+      class="tab-button no-underline text-inherit hover:no-underline focus:no-underline" data-tab="portal-tab">
+      <i class="fas fa-globe"></i>
+      <span >Portal</span>
+    </a>
+  </nav>
+  <script src="js/search.js">
+    
+    
+     
+  </script>
+</body>
+</html>
